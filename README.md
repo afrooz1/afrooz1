@@ -1,46 +1,48 @@
-Hi, I'm Afrooz Habib 
+# Hi, I'm Afrooz Habib 👋
 
-DevOps Engineer · Docker · CI/CD · Linux · AWS & Azure · MERN Developer
+### Junior DevOps Engineer | Linux | Docker | CI/CD | Ansible | Cloud
 
-Lahore, Pakistan · 📧 afroozhabib2@gmail.com · [LinkedIn](https://www.linkedin.com/in/afrooz-habib/)
+📍 Lahore, Pakistan
 
-## About me
-I'm a DevOps Engineer with hands-on experience in Linux administration, Docker containerization, CI/CD pipelines, and cloud identity & access management across AWS and Azure currently interning as a DevOps Engineer at Khired Networks.
+I'm a Computer Science graduate focused on infrastructure automation, reliable deployments, and system operations. I enjoy working with DevOps tools and building practical projects to strengthen my skills.
 
-Before DevOps, I worked as a MERN Stack Developer, and I bring that background into how I containerize and deploy real applications. My flagship project, **SmartBI**, is an AI-powered Business Intelligence platform I containerized end-to-end — a Python/FastAPI service fully Dockerized and connected to a MERN backend, with GitHub Actions automating the full CI/CD pipeline.
+### What I Work With
 
-## Tech Stack
+- Linux system administration and troubleshooting
+- Docker, Docker Compose and container management
+- CI/CD pipelines using GitHub Actions and Jenkins
+- Infrastructure automation using Ansible
+- Monitoring and observability with Prometheus, Grafana and Loki
+- Cloud technologies and Infrastructure as Code
 
-**DevOps & Cloud:** Docker · GitHub Actions · Jenkins · CI/CD · Terraform · AWS (S3, IAM) · Azure (Entra ID, Conditional Access) · DevSecOps
+### Featured Projects
 
-**Linux & Scripting:** Linux Administration · Bash · Cron · SSH/SCP/SFTP
+- Ansible Infrastructure Automation
+- GitHub Actions CI/CD Pipeline
+- Todo Application CI/CD Pipeline
+- Monitoring Stack Lab
 
-**Databases:** MySQL · PostgreSQL · MongoDB
+### Technical Skills
 
-**Full-Stack (background):** React.js · Node.js · Express.js · REST APIs · JWT
+**Operating Systems:** Linux, Ubuntu
 
-**Data & AI:** Python · FastAPI · Prophet · PyOD · Pandas · NumPy
+**CI/CD & Version Control:** Git, GitHub, GitHub Actions, Jenkins
 
-## Featured Projects
+**Containers:** Docker, Docker Compose, Docker Hub
 
-| Project | Description | Stack |
-|---|---|---|
-| **SmartBI** | AI-powered BI platform — forecasting, anomaly detection, containerized AI service | MERN · Python · FastAPI · Docker · GitHub Actions |
-| **voting-app-devops** | Voting app with full Docker containerization and CI/CD pipeline | Docker · GitHub Actions · CI/CD |
-| **secure-webapp-devsecops** | Security-hardened web app with Terraform IaC and Azure DevSecOps pipeline | Terraform · Azure · DevSecOps |
-| **aws-static-website-s3** | Static website deployed on AWS S3 with CloudFront CDN | AWS S3 · CloudFront · GitHub Actions |
-| **Mern-Estate** | Full-stack real estate marketplace — JWT auth, Google OAuth, Redux | MERN · Redux · Firebase |
+**Automation & IaC:** Ansible, Terraform (Azure), Bash, PowerShell, Python
 
-## Experience
-**DevOps Intern @ Khired Networks** *(Aug 2026 – Present)*
-Linux administration · Docker · Git/GitHub workflows · networking · MySQL/PostgreSQL
+**Monitoring:** Prometheus, Grafana, Loki, Alloy, Alertmanager
 
-**DevSecOps Intern @ MicroTechX** *(Jun – Sep 2025)*
-Azure IAM · Microsoft Entra ID · Conditional Access · DevSecOps workflows
+**Cloud:** AWS, Microsoft Azure
 
-**Web Development Intern @ Rhombix Technologies** *(Oct – Dec 2024)*
-React.js · component architecture · Agile delivery
+**Security:** Microsoft Entra ID, Azure IAM, Endpoint Security
 
-## Certifications
-- AWS Cloud Practitioner Essentials — AWS Training & Certification
-- Full Stack Web Development — NEXSKILL
+### Certification
+
+- AWS Certified Cloud Practitioner
+
+### Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/afrooz-habib/)
+- [GitHub](https://github.com/afrooz1)
