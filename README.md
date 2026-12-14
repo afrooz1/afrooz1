@@ -4,23 +4,16 @@
 
 📍 Lahore, Pakistan
 
-I'm a Computer Science graduate focused on infrastructure automation, reliable deployments, and system operations. I enjoy working with DevOps tools and building practical projects to strengthen my skills.
-
-### What I Work With
-
-- Linux system administration and troubleshooting
-- Docker, Docker Compose and container management
-- CI/CD pipelines using GitHub Actions and Jenkins
-- Infrastructure automation using Ansible
-- Monitoring and observability with Prometheus, Grafana and Loki
-- Cloud technologies and Infrastructure as Code
+I'm a Computer Science graduate focused on DevOps, infrastructure automation, and cloud technologies. I work with Linux, Docker, CI/CD pipelines, and Ansible, building practical solutions for automated deployments, server configuration, and monitoring. I'm interested in improving system reliability and streamlining infrastructure operations through automation.
 
 ### Featured Projects
 
-- Ansible Infrastructure Automation
-- GitHub Actions CI/CD Pipeline
-- Todo Application CI/CD Pipeline
-- Monitoring Stack Lab
+- [Ansible Infrastructure Automation](https://github.com/afrooz1/ansible-infrastructure-automation)
+- [Ansible DevOps Projects](https://github.com/afrooz1/ansible-devops-projects)
+- [GitHub Actions CI/CD Pipeline](https://github.com/afrooz1/github-actions-cicd-practice)
+- [Todo Application CI/CD Pipeline](https://github.com/afrooz1/todo-cicd-pipeline)
+- [Secure Web App DevSecOps](https://github.com/afrooz1/secure-webapp-devsecops)
+- [Simple Web App – Jenkins CI/CD](https://github.com/afrooz1/simple-web-app)
 
 ### Technical Skills
 
