@@ -22,14 +22,14 @@ I'm a Computer Science graduate focused on DevOps, infrastructure automation, an
 
 **Security:** Microsoft Entra ID, Azure IAM, Endpoint Security
 
-### Featured Projects
+### Featured DevOps Projects
 
-- [Ansible Infrastructure Automation](https://github.com/afrooz1/ansible-infrastructure-automation)
-- [Ansible DevOps Projects](https://github.com/afrooz1/ansible-devops-projects)
-- [GitHub Actions CI/CD Pipeline](https://github.com/afrooz1/github-actions-cicd-practice)
-- [Todo Application CI/CD Pipeline](https://github.com/afrooz1/todo-cicd-pipeline)
-- [Secure Web App DevSecOps](https://github.com/afrooz1/secure-webapp-devsecops)
-- [Simple Web App – Jenkins CI/CD](https://github.com/afrooz1/simple-web-app)
+- **[Ansible Infrastructure Automation](https://github.com/afrooz1/ansible-infrastructure-automation)** — Automated Ubuntu server configuration, reusable Ansible roles, Jinja2 templates and rolling updates.
+- **[Monitoring & Observability Lab](https://github.com/afrooz1/monitoring-observability-lab)** — Container monitoring, centralized logging, dashboards and alert notifications using Prometheus, Grafana, Loki and Alloy.
+- **[GitHub Actions CI/CD Pipeline](https://github.com/afrooz1/github-actions-cicd-practice)** — Automated Python testing, Docker image builds, API validation and Docker Hub publishing.
+- **[Ansible DevOps Projects](https://github.com/afrooz1/ansible-devops-projects)** — Practical multi-server automation, application deployment and Docker orchestration.
+- **[Todo Application CI/CD](https://github.com/afrooz1/todo-cicd-pipeline)** — Automated testing, container image publishing and deployment verification.
+- **[Secure Web App DevSecOps](https://github.com/afrooz1/secure-webapp-devsecops)** — Azure, Terraform, GitHub Actions and application security practices.
 
 ### Certification
 
